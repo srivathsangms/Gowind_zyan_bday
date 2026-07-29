@@ -16,14 +16,8 @@ import { CinematicBackground } from '@/components/CinematicBackground';
 
 export default function Home() {
   const [started, setStarted] = useState(false);
-  const [reached, setReached] = useState(false);
   const [fireworks, setFireworks] = useState(false);
   const [activeBg, setActiveBg] = useState('/images/photo5.jpg');
-
-  const handleMidnight = () => {
-    setFireworks(true);
-    setTimeout(() => setFireworks(false), 8000);
-  };
 
   return (
     <SmoothScroll>
@@ -46,36 +40,26 @@ export default function Home() {
         {/* ── Story Flow ── */}
         {started && (
           <div className="relative z-10">
-            {/* 1. Countdown → Birthday Reveal */}
-            <CountdownHero
-              onMidnight={handleMidnight}
-              reached={reached}
-              setReached={setReached}
-              setActiveBg={setActiveBg}
-            />
+            {/* 1. Hero Reveal */}
+            <CountdownHero setActiveBg={setActiveBg} />
 
-            {/* Everything below reveals after midnight / preview */}
-            {reached && (
-              <>
-                {/* 2. Who Is Janani */}
-                <AboutSection setActiveBg={setActiveBg} />
+            {/* 2. Who Is Janani */}
+            <AboutSection setActiveBg={setActiveBg} />
 
-                {/* 3. Her Smile + Her Strength */}
-                <SmileAndStrength setActiveBg={setActiveBg} />
+            {/* 3. Her Smile + Her Strength */}
+            <SmileAndStrength setActiveBg={setActiveBg} />
 
-                {/* 4. Annan's Letter */}
-                <BrotherLetter setActiveBg={setActiveBg} />
+            {/* 4. Annan's Letter */}
+            <BrotherLetter setActiveBg={setActiveBg} />
 
-                {/* 5. Birthday Gift Surprise */}
-                <GiftUnboxing setActiveBg={setActiveBg} />
+            {/* 5. Birthday Gift Surprise */}
+            <GiftUnboxing setActiveBg={setActiveBg} />
 
-                {/* 6. Final Blessing & Portrait */}
-                <FinalBlessing setActiveBg={setActiveBg} />
+            {/* 6. Final Blessing & Portrait */}
+            <FinalBlessing setActiveBg={setActiveBg} />
 
-                {/* 7. Calm End Credits */}
-                <EndCredits setActiveBg={setActiveBg} />
-              </>
-            )}
+            {/* 7. Calm End Credits */}
+            <EndCredits setActiveBg={setActiveBg} />
           </div>
         )}
       </main>
