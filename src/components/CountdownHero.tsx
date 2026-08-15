@@ -15,7 +15,7 @@ export const CountdownHero: React.FC<Props> = ({ setActiveBg }) => {
   // ── Birthday Reveal ──
   return (
     <motion.section 
-      onViewportEnter={() => setActiveBg('/images/photo5.jpg')}
+      onViewportEnter={() => setActiveBg('/images/zayn3_cinematic.png')}
       className="relative min-h-[90vh] flex flex-col items-center justify-center py-16 px-4"
     >
       <motion.div

@@ -27,7 +27,7 @@ export const GiftUnboxing: React.FC<Props> = ({ setActiveBg }) => {
 
   return (
     <motion.section 
-      onViewportEnter={() => setActiveBg('/images/photo3.jpg')}
+      onViewportEnter={() => setActiveBg('/images/zayn2.jpg')}
       viewport={{ amount: 0.5 }}
       className="relative min-h-[90vh] flex flex-col items-center justify-center py-12 px-4"
     >

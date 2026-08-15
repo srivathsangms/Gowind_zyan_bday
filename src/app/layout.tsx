@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'இனிய பிறந்தநாள் நல்வாழ்த்துகள், ஜனனி! ✨',
-  description: 'ஒரு அண்ணனின் மனதில் இருந்து வந்த சிறப்பான பிறந்தநாள் பரிசு.',
+  title: 'Happy Birthday Zayn! 🤍✨ — From zara_.lovezz',
+  description: 'A heartfelt birthday tribute for Zayn (Muzammil) from fans Visali & Nithya, Madurai. 🤍🫶🏻',
   robots: {
     index: false,
     follow: false,

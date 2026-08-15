@@ -5,14 +5,12 @@ import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const backgroundImages = [
-  '/images/photo1.jpg',
-  '/images/photo2.jpg',
-  '/images/photo3.jpg',
-  '/images/photo4.jpg',
-  '/images/photo5.jpg',
-  '/images/photo6.jpg',
-  '/images/photo7.jpg',
-  '/images/photo8.jpg',
+  '/images/zayn1.png',
+  '/images/zayn2.jpg',
+  '/images/zayn3_cinematic.png',
+  '/images/zayn4_golden.png',
+  '/images/zayn5_neon.png',
+  '/images/zayn6_vintage.png',
 ];
 
 export const BackgroundPhotos: React.FC = () => {
@@ -52,7 +50,7 @@ export const BackgroundPhotos: React.FC = () => {
         >
           <Image
             src={backgroundImages[currentIdx]}
-            alt="Janani Background Backdrop"
+            alt="Zayn Background Backdrop"
             fill
             priority
             className="object-cover animate-ken-burns"

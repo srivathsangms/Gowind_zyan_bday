@@ -19,7 +19,7 @@ export const SmileAndStrength: React.FC<Props> = ({ setActiveBg }) => (
   <>
     {/* ── Her Smile ── */}
     <motion.section 
-      onViewportEnter={() => setActiveBg('/images/photo2.jpg')}
+      onViewportEnter={() => setActiveBg('/images/zayn4_golden.png')}
       viewport={{ amount: 0.5 }}
       className="relative min-h-[90vh] flex flex-col items-center justify-center py-12 px-4"
     >
@@ -47,7 +47,7 @@ export const SmileAndStrength: React.FC<Props> = ({ setActiveBg }) => (
 
     {/* ── Her Strength ── */}
     <motion.section 
-      onViewportEnter={() => setActiveBg('/images/photo4.jpg')}
+      onViewportEnter={() => setActiveBg('/images/zayn5_neon.png')}
       viewport={{ amount: 0.5 }}
       className="relative min-h-[90vh] flex flex-col items-center justify-center py-12 px-4"
     >

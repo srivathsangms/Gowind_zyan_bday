@@ -17,7 +17,7 @@ import { CinematicBackground } from '@/components/CinematicBackground';
 export default function Home() {
   const [started, setStarted] = useState(false);
   const [fireworks, setFireworks] = useState(false);
-  const [activeBg, setActiveBg] = useState('/images/photo5.jpg');
+  const [activeBg, setActiveBg] = useState('/images/zayn1.png');
 
   return (
     <SmoothScroll>
@@ -43,13 +43,13 @@ export default function Home() {
             {/* 1. Hero Reveal */}
             <CountdownHero setActiveBg={setActiveBg} />
 
-            {/* 2. Who Is Janani */}
+            {/* 2. Who Is Zayn */}
             <AboutSection setActiveBg={setActiveBg} />
 
-            {/* 3. Her Smile + Her Strength */}
+            {/* 3. The Journey + Positive Vibes */}
             <SmileAndStrength setActiveBg={setActiveBg} />
 
-            {/* 4. Annan's Letter */}
+            {/* 4. Fan Letter */}
             <BrotherLetter setActiveBg={setActiveBg} />
 
             {/* 5. Birthday Gift Surprise */}

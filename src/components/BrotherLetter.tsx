@@ -17,7 +17,7 @@ interface Props {
 
 export const BrotherLetter: React.FC<Props> = ({ setActiveBg }) => (
   <motion.section 
-    onViewportEnter={() => setActiveBg('/images/photo7.jpg')}
+    onViewportEnter={() => setActiveBg('/images/zayn6_vintage.png')}
     viewport={{ amount: 0.5 }}
     className="relative min-h-[90vh] flex flex-col items-center justify-center py-12 px-4"
   >
